@@ -10,7 +10,7 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 |---|---|---|
 | Ứng viên ở tỉnh lân cận | DI | Can thiệp mang tính hỗ trợ (cấp cơ hội việc làm), ứng viên đủ năng lực bị từ chối oan chịu thiệt nặng nhất, nên chọn DI để bảo đảm tỷ lệ được duyệt của nhóm tỉnh lân cận đạt tối thiểu 80% nhóm cao nhất mà không bị kéo xuống bởi thiên lệch trong nhãn quyết định cũ. |
 | Trưởng phòng tuyển dụng | … | … |
-| Pháp chế | … | … |
+| Pháp chế | DI | Can thiệp tuyển dụng mang tính hỗ trợ (cấp cơ hội việc làm) nên chọn DI (ngưỡng 0.80) để giảm rủi ro phân biệt đối xử gián tiếp và tránh phụ thuộc nhãn lịch sử thiên lệch, đồng thời theo dõi thêm EO và lưu hồ sơ giải trình. |
 | Giám đốc vận hành | … | … |
 
 ## 1 · Giao thoa
