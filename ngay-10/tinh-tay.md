@@ -5,8 +5,8 @@
 
 | Nhóm | Số người | Số được duyệt | Tỷ lệ duyệt | Số đủ điều kiện | Số đủ điều kiện được duyệt | TPR |
 |---|---|---|---|---|---|---|
-| Nam | … | … | … | … | … | … |
-| Nữ | … | … | … | … | … | … |
+| Nam | 10 | 5 | 0.50 | 5 | 5 | 1.00 |
+| Nữ | 10 | 5 | 0.50 | 8 | 5 | 0.63 |
 
-- Theo tỷ lệ duyệt ngang nhau, mô hình có công bằng không, vì sao: …
-- Theo cơ hội ngang nhau (TPR), mô hình có công bằng không, vì sao: …
+- Theo tỷ lệ duyệt ngang nhau, mô hình có công bằng không, vì sao: Có. Nam và Nữ cùng được duyệt 5/10, tỷ lệ 0.50 cho cả hai nhóm, DI = 1.00.
+- Theo cơ hội ngang nhau (TPR), mô hình có công bằng không, vì sao: Không. Nam đủ điều kiện được duyệt 5/5 (TPR 1.00), Nữ đủ điều kiện chỉ được duyệt 5/8 (TPR 0.63), nên 3 nữ đủ điều kiện (U16, U17, U18) bị từ chối oan trong khi không có nam đủ điều kiện nào bị từ chối.
