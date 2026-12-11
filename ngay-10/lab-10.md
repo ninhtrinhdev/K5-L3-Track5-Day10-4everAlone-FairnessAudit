@@ -11,7 +11,7 @@
 ## Nguồn đã kiểm lại
 
 - Số liệu `v1` và `v2` (`ket-qua/v1-cong-bang.md`, `ket-qua/v2-cong-bang.md`) và output `python3 scripts/giai_thich.py --ten v1 --ho-so H01232` / `--ten v2 --ho-so H00902` trong phiên làm việc.
-- Quy định làm bài và tiêu chí chấm điểm trong `RULES.md`, `README.md`, `RUBRIC.md` và `chia-viec.md` (không sửa `du-lieu/` và `scripts/`, chủ hệ thống là chức danh nghiệp vụ, câu hỏi pháp lý chuyển Pháp chế).
+- Quy định làm bài và tiêu chí chấm điểm trong `RULES.md`, `README.md` và `RUBRIC.md` (không sửa `du-lieu/` và `scripts/`, chủ hệ thống là chức danh nghiệp vụ, câu hỏi pháp lý chuyển Pháp chế).
 
 ## Phần B (40 điểm)
 
