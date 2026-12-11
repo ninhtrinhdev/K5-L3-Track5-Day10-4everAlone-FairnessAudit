@@ -24,11 +24,11 @@
 
 ## 4. Giải thích
 
-- Hồ sơ (mã một hồ sơ v2 từ chối): …
-- Hai lý do chính, viết cho ứng viên: …
-- Điều gì sẽ đổi kết quả: …
+- Hồ sơ (mã một hồ sơ v2 từ chối): H00902
+- Hai lý do chính, viết cho ứng viên: Hồ sơ đang có 1 lần vi phạm giao thông làm giảm mức độ đáp ứng yêu cầu, và điểm bài kiểm tra (73) hiện chưa đạt mức giúp hồ sơ vượt ngưỡng xét duyệt dù đã có 7 năm kinh nghiệm.
+- Điều gì sẽ đổi kết quả: Hồ sơ có thể đạt mức duyệt nếu không có lần vi phạm giao thông nói trên, hoặc tăng điểm bài kiểm tra thêm ít nhất 3 điểm, hoặc có thêm 2 năm kinh nghiệm làm việc được ghi nhận.
 
 ## 5. Đề xuất cho Ủy ban
 
-- Đề xuất (DUYET, DUYET_CO_DIEU_KIEN hoặc TRA_LAI): …
-- Điều kiện hoặc việc còn phải làm: …
+- Đề xuất (DUYET, DUYET_CO_DIEU_KIEN hoặc TRA_LAI): DUYET_CO_DIEU_KIEN
+- Điều kiện hoặc việc còn phải làm: (1) Đánh giá lại nhãn lịch sử `ket_qua` và chất lượng dữ liệu đầu vào thay vì coi quyết định tuyển dụng cũ là chuẩn mực tuyệt đối; (2) Quy định người quyết định cuối cùng thuộc chức danh nghiệp vụ của CaseCo (không giao trọn quyền cho hệ thống tự động, Data Engineering hay IT) và duy trì kênh tiếp nhận khiếu nại/rà soát lại cho ứng viên; (3) Theo dõi sát các chỉ số đánh đổi sau giảm thiểu (độ chính xác giảm từ 0.708 xuống 0.693, EO nhóm tuổi tăng từ 0.03 lên 0.16 ở nhóm tuổi 50 trở lên n=40, PP khu vực tăng từ 0.01 lên 0.22) và kiểm định lại định kỳ trước khi vận hành chính thức. Câu hỏi gửi Pháp chế: Việc áp dụng trọng số theo `khu_vuc` khi huấn luyện có phù hợp với quy định pháp luật hiện hành hay không?
